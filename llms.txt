@@ -1,0 +1,10 @@
+# Sovereign Estates
+
+> Sovereign Estates is a California real estate business (sole proprietorship).
+
+## Pages
+
+- [Sovereign Estates](https://sovereignestates16-sketch.github.io/index.html): Home: what Sovereign Estates is and the tools it uses.
+- [For investors buying in California - Sovereign Estates](https://sovereignestates16-sketch.github.io/buyers.html): Information for investors buying in California.
+- [Privacy policy - Sovereign Estates](https://sovereignestates16-sketch.github.io/privacy.html): Privacy policy.
+- [Terms of service - Sovereign Estates](https://sovereignestates16-sketch.github.io/terms.html): Terms of service.
